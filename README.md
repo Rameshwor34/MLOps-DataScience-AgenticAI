@@ -1,5 +1,7 @@
 # MLOps, Data Science, and Agentic AI
 
+[**Open website**](https://rameshwor34.github.io/MLOps-DataScience-AgenticAI/)
+
 This repository contains the complete implementation for the Data Science and Agentic AI assignments (W15, W16, and W17). It demonstrates advanced integration of traditional Machine Learning operations (MLOps) with modern Large Language Model (LLM) Agentic workflows.
 
 ## Repository Structure
